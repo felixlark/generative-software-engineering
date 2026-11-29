@@ -49,12 +49,23 @@ EGM 是 Google 的 Elephant & Goldfish Model，使用保有上下文的负责人
 
 审查人数、标准、角色文件、复审和收敛条件从所选 EGM 当前技能读取；本入口不维护另一份协议。方案审查与候选代码审查按[各自范围](https://github.com/felixlark/generative-software-engineering/blob/main/docs/COLLABORATION.md#review-scope-and-evidence-reuse)取证。
 
+## UI、UX 与 HCI
+
+界面任务先读 [UI、UX 与 HCI 选路](ui-ux-hci.md)，确认实际平台、既有设计系统和最少设计合同，再按下表加载当前所需入口。单纯使用视觉技能不替代平台官方规范、真实运行或用户研究。
+
+| 何时调用 | 当前技能名 | 交接回 GSE 的结果 |
+| --- | --- | --- |
+| 用户可见界面的设计、重设计、批评、审计、打磨、动效或关键状态 | `impeccable`；先核实际安装版本与平台配置 | 用户任务与交互判断、视觉主导源、关键状态和渲染后证据 |
+| HTML、CSS、浏览器端 JavaScript 或 Web 界面的平台行为 | `modern-web-guidance:modern-web-guidance` | 当前 Web 指南、采用情况、兼容回退和实际运行结果 |
+| macOS、iOS、iPadOS 或其他 Apple 平台的界面设计与实现 | `apple-platform-guidance`；按需调用 Xcode 导出的 `swiftui-specialist`、`app-resizability` 等叶技能 | 实际部署目标、HIG／API 依据、构建与目标设备或模拟器证据 |
+| Android、Expo／React Native、Flutter 界面出现实际项目需求 | 对应官方技能仅在其当前安装入口和版本匹配时使用；否则记录缺口并依官方平台规范继续 | 目标端工具链、实际设备或模拟器运行、平台差异和未验项 |
+| 有正式 Figma 或组件库设计源 | 使用实际安装的 Figma 连接器／实现技能 | 设计节点、组件映射、权限边界和运行后的界面 |
+
 ## 平台、验证与持续交付
 
 | 何时调用 | 当前技能名 | 交接回 GSE 的结果 |
 | --- | --- | --- |
-| macOS、iOS、iPadOS 或其他 Apple 平台的设计、实现、评审、调试、构建、签名、公证或分发 | `apple-platform-guidance`；按需调用 Apple 从 Xcode 导出的 `swiftui-specialist`、`xctrace`、`modernize-tests` 等叶技能和 Xcode MCP `DocumentationSearch` | 实际部署目标、Xcode／SDK、官方文档链接与访问时间、采用的公开 API、构建／测试／运行证据和未验项 |
-| HTML、CSS、浏览器端 JavaScript 或 Web 界面，在实施前 | `modern-web-guidance:modern-web-guidance` | 当前官方指南及受影响实现的采用情况 |
+| macOS、iOS、iPadOS 或其他 Apple 平台的实现、评审、调试、构建、签名、公证或分发 | `apple-platform-guidance`；按需调用 Apple 从 Xcode 导出的 `swiftui-specialist`、`xctrace`、`modernize-tests` 等叶技能和 Xcode MCP `DocumentationSearch` | 实际部署目标、Xcode／SDK、官方文档链接与访问时间、采用的公开 API、构建／测试／运行证据和未验项 |
 | 本机 Chrome 已解压扩展更新、重载、换加载目录或回滚 | [`chrome-extension-update`](https://github.com/felixlark/generative-software-engineering/blob/main/skills/chrome-extension-update/SKILL.md) | OCU 实际加载路径、版本、ID、启用状态及受影响页面读回 |
 | 生成或实质修改 Codex 技能 | `skill-creator` | 作用域清楚的技能及适用的检查结果 |
 | 准备声称完成，但候选与真实结果的证据尚需核对 | `verification-before-completion` | 与候选和声明绑定的完成证据及真实缺口 |
