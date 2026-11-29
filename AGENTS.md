@@ -1,5 +1,10 @@
 # Agent instructions
 
+## 本仓研发与规则入口
+
+- 本仓是 GSE 方法、可移植 Skill 和实验的研发正本；维护与分发见 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)。
+- 适用的共用治理按全局 guidance 读取 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md)；旧 court-index／court-unified 包保留历史追溯。
+
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
 
 Before editing, inspect the current git status and preserve unrelated work. One writer owns the canonical checkout; concurrent work stays read-only and repository writes serialize. Do not create new worktrees or clean pre-existing residue without a separate exact user request. Generated development output follows the host's workspace instructions and stays outside `~/Documents`.
