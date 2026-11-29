@@ -26,6 +26,12 @@ GSE_MARKERS = (
     "blocked(baseline-missing)",
     "../professional-engineering-baseline/SKILL.md",
 )
+UI_ROUTING_MARKERS = (
+    "ui-ux-hci.md",
+    "`impeccable`",
+    "`modern-web-guidance:modern-web-guidance`",
+    "`apple-platform-guidance`",
+)
 
 
 def digest(path: Path) -> str:
@@ -49,7 +55,7 @@ def write_manifest(skill_dir: Path, manifest: Path, skill: str) -> dict[str, Any
     value = {
         "schema": "gse.skill-install-manifest/v1",
         "skill": skill,
-        "version": "2026-11-26",
+        "version": "2026-11-29",
         "files": skill_files(skill_dir, manifest),
     }
     encoded = (json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode()
@@ -141,6 +147,7 @@ def check_target(
 def check_gse_contract(root: Path) -> list[str]:
     skill = root / "generative-software-engineering/SKILL.md"
     route = root / "generative-software-engineering/references/skill-routing.md"
+    ui_routing = root / "generative-software-engineering/references/ui-ux-hci.md"
     prompt = root / "generative-software-engineering/agents/openai.yaml"
     errors = []
     if not skill.is_file():
@@ -158,6 +165,16 @@ def check_gse_contract(root: Path) -> list[str]:
         for marker in ("professional-engineering-baseline", "blocked(baseline-missing)"):
             if marker not in route_text:
                 errors.append(f"{route}: missing marker {marker}")
+        for marker in UI_ROUTING_MARKERS:
+            if marker not in route_text:
+                errors.append(f"{route}: missing UI routing marker {marker}")
+    if not ui_routing.is_file():
+        errors.append(f"missing GSE UI/UX/HCI routing: {ui_routing}")
+    else:
+        ui_text = ui_routing.read_text()
+        for marker in ("目标用户和任务", "impeccable", "平台官方规范", "未覆盖项"):
+            if marker not in ui_text:
+                errors.append(f"{ui_routing}: missing marker {marker}")
     if not prompt.is_file():
         errors.append(f"missing GSE default prompt: {prompt}")
     elif "professional-engineering-baseline" not in prompt.read_text():

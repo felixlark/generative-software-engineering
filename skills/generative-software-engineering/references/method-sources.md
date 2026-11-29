@@ -11,6 +11,10 @@
 | Google 的 [Elephant & Goldfish Model](https://github.com/google/elephant-goldfish-model) | 方案构思、起草与独立审查；角色、标准、迭代合同归 EGM |
 | Anthropic 的 [code-simplifier](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-simplifier) | 当前代码的行为保持型简化；使用实际安装技能 |
 | [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) | Chrome、Edge、Firefox、MDN 团队与社区维护的 Web 指导；协议、工具参数与平台指南归官方技能 |
+| Paul Bakaus 的 [Impeccable](https://github.com/pbakaus/impeccable) | UI 设计、批评、审计、适配与动效方法；Apache-2.0，GSE 只负责界面任务选路，方法继续由实际安装版本维护 |
+| [Apple Platform Guidance](https://github.com/felixlark/generative-software-engineering/blob/main/skills/apple-platform-guidance/SKILL.md) | Apple 官方文档、HIG、Xcode／SDK 与导出叶技能的路由；平台事实以 Apple 当前来源为准 |
+| [Android Skills](https://github.com/android/skills)、[Expo Skills](https://github.com/expo/skills)、[Flutter Agent Plugins](https://github.com/flutter/agent-plugins) | Android、React Native／Expo 与 Flutter 的按需官方工程入口；包、许可证、版本和工具能力由各来源维护 |
+| [NN/g usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)、[WCAG 2.2](https://www.w3.org/TR/WCAG22/)、[Microsoft HAX](https://www.microsoft.com/en-us/haxtoolkit/ai-guidelines/) | 可用性、Web 无障碍与 AI 交互的规范依据；规范不等于已安装 Skill，也不替代真实用户测试 |
 
 其他工程技能依当前宿主目录定位，依赖可用性和实际调用分别取证。本入口不固定版本，不代表自动安装／升级原技能；复用仍有效的来源证据。
 
