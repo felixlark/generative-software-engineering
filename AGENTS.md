@@ -3,9 +3,12 @@
 
 ## 团队项目职责
 
-- 项目组由**主管**负责 HOW、任务分配、依赖、发布与结果闭环，**专员**承办已授权成果并提交测试、变更及真实运行证据。
+- 项目组由**主管**负责 HOW、任务分配、依赖、发布、结果闭环与最终验收；**专员**承办已授权成果，提交与变更相称的验证、变更说明及真实运行证据。
+- 每个具体执行事项开始前绑定唯一主 Issue；主 Issue 登记 canonical URL、执行 thread／task ID、当前 writer 与验收条件，执行任务保留同一 Issue URL 和 thread／task ID。不得从 PR、消息或同号跨仓推断 Issue。
+- 同一 checkout／worktree、安装现场及发布资源同一时刻只允许一名活动 writer；保留并核对既有 dirty、暂停和 unknown，换手前先停止或隔离原 writer，禁止覆盖或替代写入。
+- **专员验证与主管验收**：专员完成定向检查并回写命令、结果与未验项；主管复核候选、范围与证据后负责最终验收和结案。PR 合并、构建、局部测试或安装回执只证明对应层级，不代替真实用户入口验收。
 - 目标与重要取舍由用户同 **ChatGPT 办公室**主管（Bot）／专员议定；本项目正式任务与跨组织公文通过 GitHub Issue／PR 流转，项目组内部在已授权范围使用 A2A。
-- 共用制度以 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md) 为正本，版本校验见[同步规范](https://github.com/smart-shadow/Cabinet/blob/main/organization/source-sync.md)。本仓 `AGENTS.md` 保留当前项目专业边界和执行方法。
+- 共用制度以 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md) 为正本；版本关系与跨端同步按该文件的「六、制度与跨端同步」和 12.4 节执行。本仓 `AGENTS.md` 保留当前项目专业边界和执行方法。
 
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
 
