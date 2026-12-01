@@ -1,14 +1,16 @@
 ---
 name: generative-software-engineering
-description: 软件开发、修复、重构、旧项目／屎山代码全面清理、集成与交付的统一入口。所有实现类任务默认先应用 professional-engineering-baseline，再按当前问题调用独立维护的工程技能，选择相称验证并完成真实交付；完全只读的解释、分析、调研和未落地草稿按请求交付。
+description: Development 的具体工程工作 Skill。软件开发、修复、重构、旧项目／屎山代码全面清理、集成与交付任务从 Development 部门入口进入后，由 GSE 统一路由；实现类任务默认先应用 professional-engineering-baseline，再按当前问题调用独立维护的工程技能，选择相称验证并完成真实交付；完全只读的解释、分析、调研和未落地草稿按请求交付。
 metadata:
-  revision: "2026-11-29"
-  short-description: 统一工程入口，按需串联独立技能并完成真实交付
+  revision: "2026-12-02"
+  short-description: Development 的具体工程工作 Skill，按需路由实现门禁与叶技能
 ---
 
-# GSE 工程入口
+# GSE 工程工作 Skill
 
 从用户要看到的结果出发，核对实际差异、范围、授权和验收入口，由原结果负责人持续完成最小完整变更与真实交付。小修直接实施和定向复验；重要取舍才形成方案。只读解释、设计或起草按用户所请求的产物交付。
+
+本 Skill 是 Development 部门入口链接的具体工作 Skill，不替代或合并 `Development/SKILL.md`。进入工程实现后，GSE 负责选路、实现门禁和交付衔接；专门的平台、领域和流程方法继续由各自 Skill 维护。
 
 GSE 维护结果责任、选路和交付衔接；专门方法由各自技能维护。新装工程或流程技能接入时，只记录触发条件、当前入口与交接结果，具体规则、案例、角色和工具协议留在原技能。调用时读取当前可用版本，更新各自来源即可生效，不把安装变成向 GSE 复制内容的步骤。
 
