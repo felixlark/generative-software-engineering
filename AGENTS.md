@@ -10,6 +10,14 @@
 - 目标与重要取舍由用户同 **ChatGPT 办公室**主管（Bot）／专员议定；本项目正式任务与跨组织公文通过 GitHub Issue／PR 流转，项目组内部在已授权范围使用 A2A。
 - 共用制度以 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md) 为正本；版本关系与跨端同步按该文件的「六、制度与跨端同步」和 12.4 节执行。本仓 `AGENTS.md` 保留当前项目专业边界和执行方法。
 
+## 按事项使用部门 Skill
+
+主管分派、专员直接接单和后续沿用使用同一入口：按事项性质选用现有部门 Skill，以 Skill 当前版本决定方法、检查和证据。
+
+- 工程事项先加载 `Development`；实施前按 `Development` 指引加载 `professional-engineering-baseline`，再按影响面选用平台 Skill。
+- 研究、内容和其他专业事项按实际需要选用对应部门 Skill。
+- 专员在真实事项中记录实际加载的 Skill、落实的检查和可复核结果；Skill 不可用或暂无适用事项时，记录原因和下一检查点。
+
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
 
 Before editing, inspect the current git status and preserve unrelated work. One writer owns the canonical checkout; concurrent work stays read-only and repository writes serialize. Do not create new worktrees or clean pre-existing residue without a separate exact user request. Generated development output follows the host's workspace instructions and stays outside `~/Documents`.
@@ -50,7 +58,7 @@ GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程
 
 ### Pre-merge review (English translation)
 
-Apply proposal, code, and formal-report review within their respective scopes and reuse valid evidence under the [collaboration rules](docs/COLLABORATION.md#review-scope-and-evidence-reuse). Enable candidate-level independent code review when the user, an applicable project contract, or a specific high-risk gap requires it; this repository adds no blanket wait for Codex automatic review. Preserve existing user-required and platform-required checks and resolve applicable blocking findings before merging.
+Apply proposal, code, and formal report review within their respective scopes and reuse valid evidence under the [collaboration rules](docs/COLLABORATION.md#review-scope-and-evidence-reuse). Enable candidate-level independent code review when the user, an applicable project contract, or a specific high-risk gap requires it; this repository adds no blanket wait for Codex automatic review. Preserve existing user-required and platform-required checks and resolve applicable blocking findings before merging.
 
 ## 自动交付
 
