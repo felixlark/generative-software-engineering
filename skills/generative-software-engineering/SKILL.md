@@ -53,7 +53,8 @@ GSE 维护结果责任、选路和交付衔接；专门方法由各自技能维�
 
 ## GSE 自身的按需参考
 
-- 方案或候选代码独立审查：用户、项目要求或具体高风险缺口时读[独立审查](references/independent-review.md)。
+- 方案审查：按上文触发条件读[独立审查](references/independent-review.md)。
+- 候选级独立代码审查：用户、项目要求或具体高风险缺口时读同一[独立审查](references/independent-review.md)。
 - 界面任务的用户任务、平台分工、视觉主导源与 HCI 验收：[UI、UX 与 HCI 选路](references/ui-ux-hci.md)。
 - 多入口验收与项目合同衔接：[项目验收地图](references/project-verification.md)；性能主张：[性能证据](references/performance-evidence.md)。
 - 测试选择、增量执行、结果复用和发布级全量边界：[测试执行策略](references/test-execution-strategy.md)。
