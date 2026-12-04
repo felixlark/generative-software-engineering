@@ -40,14 +40,14 @@ pstack 是 Lauren Tan 的工程技能工具集。按实际安装目录读取需�
 
 ## 方案审查
 
-EGM 是 Google 的 Elephant & Goldfish Model，使用保有上下文的负责人和新上下文读者审查方案。GSE 将稳定候选、原要求、当前决定及必要来源交给 EGM，继续负责核实发现与原始交付。
+方案审查使用 GSE 的[独立审查](independent-review.md)入口，由方案作者之外的独立上下文检查拟议思路、约束、执行准备和可观察验收。按当前宿主实际可用的能力选择评审方式；EGM 是用户明确选择或当前已实际安装时的一种实现，不是默认依赖。
 
 | 何时调用 | 当前技能名 | 交接回 GSE 的结果 |
 | --- | --- | --- |
-| 新拟或实质修改可执行方案，且非明确小修／格式调整 | `egm:egm-auto-review` | 实际完成的独立审查、裁决、修订与未解决项 |
+| 新拟或实质修改可执行方案，且非明确小修／格式调整 | GSE [独立审查](independent-review.md)；当前宿主可用的独立评审能力（如已安装的 EGM） | 实际完成的独立审查、裁决、修订与未解决项 |
 | 用户明确要互动构思、分节起草或完整评审／迭代流程 | `egm:egm-brainstorm` / `egm:egm-draft` / `egm:egm-review` / `egm:egm-review-loop`，按请求选择 | 原技能定义的产物与实际完成状态 |
 
-审查人数、标准、角色文件、复审和收敛条件从所选 EGM 当前技能读取；本入口不维护另一份协议。方案审查与候选代码审查按[各自范围](https://github.com/felixlark/generative-software-engineering/blob/main/docs/COLLABORATION.md#review-scope-and-evidence-reuse)取证。
+审查输入、证据和裁决统一按[独立审查](independent-review.md)。用户明确选择 EGM 时，其人数、标准、角色文件、复审和收敛条件从对应 EGM 当前技能读取；本入口不维护第二份协议。方案审查与候选代码审查按[各自范围](https://github.com/felixlark/generative-software-engineering/blob/main/docs/COLLABORATION.md#review-scope-and-evidence-reuse)取证。
 
 ## UI、UX 与 HCI
 

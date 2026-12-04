@@ -36,7 +36,7 @@ GSE 把代码生成看作完整工程循环中的一种手段。代码仍然重�
 
 这也改变了工程师的角色。高价值工作越来越集中在**目标定义、系统设计、任务分解、工具与环境设计、验证，以及结果责任**。GSE 明确这一变化，将其转化为工程方法，而不只是一种非正式的“管理编码 Agent”的工作方式。
 
-GSE 是 Development 部门入口链接的具体工程工作 Skill：工程实现进入 GSE 后，按[技能路由](skills/generative-software-engineering/references/skill-routing.md)选择 avoid-overkill、pstack、EGM、代码简化、Impeccable、现代 Web 指导、平台指导和交付技能。GSE 只维护何时调用、实现门禁与结果衔接；具体方法、案例和工具协议由各技能独立更新，调用时读取当前安装版本。新增工程或流程技能也按此方式接入。
+GSE 是 Development 部门入口链接的具体工程工作 Skill：工程实现进入 GSE 后，按[技能路由](skills/generative-software-engineering/references/skill-routing.md)选择 avoid-overkill、pstack、独立审查、代码简化、Impeccable、现代 Web 指导、平台指导和交付技能。GSE 只维护何时调用、实现门禁与结果衔接；具体方法、案例和工具协议由各技能独立更新，调用时读取当前安装版本。新增工程或流程技能也按此方式接入。
 
 ## 从这里开始
 

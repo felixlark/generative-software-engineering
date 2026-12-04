@@ -35,7 +35,7 @@ GSE treats code generation as one tactic inside a larger engineering loop. Code 
 
 This also changes the role of the engineer. The highest-leverage work increasingly lies in **goal definition, system design, decomposition, tool and environment design, verification, and accountability**. GSE makes that shift explicit and turns it into an engineering method rather than leaving it as an informal style of “managing coding agents.”
 
-GSE is the engineering work skill linked from the Development department entry point. Its [skill routing](skills/generative-software-engineering/references/skill-routing.md) selects avoid-overkill, pstack, EGM, code simplification, Impeccable, Modern Web Guidance, platform guidance, and delivery skills once work enters engineering implementation. GSE owns when to call them, which implementation gates apply, and how their results join delivery; each skill maintains its own methods, cases, and tool protocols. Read the currently installed source when invoked, and integrate future engineering or process skills through the same routing approach.
+GSE is the engineering work skill linked from the Development department entry point. Its [skill routing](skills/generative-software-engineering/references/skill-routing.md) selects avoid-overkill, pstack, independent review, code simplification, Impeccable, Modern Web Guidance, platform guidance, and delivery skills once work enters engineering implementation. GSE owns when to call them, which implementation gates apply, and how their results join delivery; each skill maintains its own methods, cases, and tool protocols. Read the currently installed source when invoked, and integrate future engineering or process skills through the same routing approach.
 
 ## Start here
 

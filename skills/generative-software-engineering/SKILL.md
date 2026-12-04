@@ -2,7 +2,7 @@
 name: generative-software-engineering
 description: Development 的具体工程工作 Skill。软件开发、修复、重构、旧项目／屎山代码全面清理、集成与交付任务从 Development 部门入口进入后，由 GSE 统一路由；实现类任务默认先应用 professional-engineering-baseline，再按当前问题调用独立维护的工程技能，选择相称验证并完成真实交付；完全只读的解释、分析、调研和未落地草稿按请求交付。
 metadata:
-  revision: "2026-12-02"
+  revision: "2026-12-04"
   short-description: Development 的具体工程工作 Skill，按需路由实现门禁与叶技能
 ---
 
@@ -35,7 +35,7 @@ GSE 维护结果责任、选路和交付衔接；专门方法由各自技能维�
 - 决定实现范围、增加机制或验证工作量时，使用 **avoid-overkill** 的工程模式；它也适用于检查 GSE 自身的流程改动。
 - 陈旧项目、屎山代码、全面精简或仓库瘦身，使用[旧项目全面清理](references/legacy-project-cleanup.md)，贯通需求、架构、代码、测试和部署；不是只格式化当前代码。
 - 故障先用 **systematic-debugging**；需要理解调用链、历史理由或设计模块边界时，选对应 **pstack** 叶技能。
-- 拟定或实质修改可执行方案时，调用 **egm:egm-auto-review** 做独立审查；用户明确选择完整 EGM 流程时走对应原技能。
+- 拟定或实质修改可执行方案时，按[独立审查](references/independent-review.md)使用当前宿主实际可用的独立评审能力；不得把未安装的固定工具当成已审查，没有独立上下文时如实报告限制。用户明确选择 EGM 或其他完整评审流程时，走对应原技能。
 - 用户可见的界面设计、重设计、交互、可用性或无障碍工作，先读取 [UI、UX 与 HCI 选路](references/ui-ux-hci.md)，再按目标端选择视觉、平台和验证入口；不以一套“全端最佳实践”覆盖实际平台约定。
 - HTML、CSS 或浏览器端 JavaScript 工作，实施前调用 **modern-web-guidance:modern-web-guidance**；当前代码确需简化时调用 **code-simplifier**。
 - macOS、iOS 或其他 Apple 平台的设计、实现、评审、构建、签名或分发工作，实施前调用 **apple-platform-guidance**：先核实际部署目标与 Xcode／SDK，再用 Apple 官方文档和 Xcode MCP 取事实；SwiftUI／AppKit、HIG、沙盒、公证和 App Store 规则不以模型记忆替代。
@@ -53,7 +53,7 @@ GSE 维护结果责任、选路和交付衔接；专门方法由各自技能维�
 
 ## GSE 自身的按需参考
 
-- 候选级独立代码审查：用户、项目要求或具体高风险缺口时读[独立审查](references/independent-review.md)。
+- 方案或候选代码独立审查：用户、项目要求或具体高风险缺口时读[独立审查](references/independent-review.md)。
 - 界面任务的用户任务、平台分工、视觉主导源与 HCI 验收：[UI、UX 与 HCI 选路](references/ui-ux-hci.md)。
 - 多入口验收与项目合同衔接：[项目验收地图](references/project-verification.md)；性能主张：[性能证据](references/performance-evidence.md)。
 - 测试选择、增量执行、结果复用和发布级全量边界：[测试执行策略](references/test-execution-strategy.md)。
