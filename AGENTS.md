@@ -12,11 +12,11 @@
 
 ## 按事项使用部门 Skill
 
-主管分派、专员直接接单和后续沿用使用同一入口：按事项性质选用现有部门 Skill，以 Skill 当前版本决定方法、检查和证据。
+主管分派、专员直接接单和后续沿用使用同一入口：接单后按事项从 [Cabinet 十部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#十部门入口速查) 选择部门英文名入口 Skill；工程沿 `Development` → `professional-engineering-baseline` → 按影响面选叶 Skill。Skill 只提供方法、边界和检查，不改变岗位、授权、审批、`writer`、发布、设备或验收权限；需要部门另行接办时沿目标唯一 Issue。
 
-- 工程事项先加载 `Development`；实施前按 `Development` 指引加载 `professional-engineering-baseline`，再按影响面选用平台 Skill。
-- 研究、内容和其他专业事项按实际需要选用对应部门 Skill。
-- 专员在真实事项中记录实际加载的 Skill、落实的检查和可复核结果；Skill 不可用或暂无适用事项时，记录原因和下一检查点。
+- GSE 是 `Development` 部门内的具体工程方法，不替代部门入口或 baseline。
+- 研究、内容和其他专业事项按实际需要选用对应部门入口 Skill，再按需要加载叶 Skill 或参考材料。
+- 专员在真实事项中记录实际加载的入口／叶 Skill、落实的检查和可复核结果；Skill 不可用或暂无适用事项时，记录原因和下一检查点。
 
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
 
