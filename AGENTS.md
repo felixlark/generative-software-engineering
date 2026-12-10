@@ -10,6 +10,13 @@
 - 目标与重要取舍由用户同 **ChatGPT 办公室**主管（Bot）／专员议定；本项目正式任务与跨组织公文通过 GitHub Issue／PR 流转，项目组内部在已授权范围使用 A2A。
 - 共用制度以 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md) 为正本；版本关系与跨端同步按该文件的「六、制度与跨端同步」和 12.4 节执行。本仓 `AGENTS.md` 保留当前项目专业边界和执行方法。
 
+## iOS 真机测试入口
+
+- 真实 iPhone／iPad 的调试和验收只使用 Ghosthand Skill／CLI 的截图、设备端 OCR、点击、滑动、输入和日志；禁止使用 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。当前 iOS Skill 入口为 [`apple-platform-guidance`](skills/apple-platform-guidance/SKILL.md)。
+- Simulator 的 Swift Testing、单元／集成测试和必要语义 UI 测试可以使用，但不能替代真机证据。
+- Ghosthand 故障、设备未连接或签名／配对失败时，按工具故障记录影响和恢复条件，禁止回退到 UI Automation。
+- 真机证据至少记录 Ghosthand 版本、设备与 OS、构建号、目标旅程、关键截图／OCR、操作结果和未验项。规则正本见 [Cabinet TEAM §7](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。
+
 ## 按事项使用部门 Skill
 
 主管分派、专员直接接单和后续沿用使用同一入口：接单后按事项从 [Cabinet 十部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#十部门入口速查) 选择部门英文名入口 Skill；工程沿 `Development` → `professional-engineering-baseline` → 按影响面选叶 Skill。Skill 只提供方法、边界和检查，不改变岗位、授权、审批、`writer`、发布、设备或验收权限；需要部门另行接办时沿目标唯一 Issue。
