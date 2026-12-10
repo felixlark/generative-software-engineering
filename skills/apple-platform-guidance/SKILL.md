@@ -2,7 +2,7 @@
 name: apple-platform-guidance
 description: Use when designing, implementing, reviewing, debugging, building, signing, distributing, or testing macOS or other Apple-platform software. Requires current Apple documentation and Xcode/SDK facts instead of memory for APIs, availability, HIG, App Store rules, entitlements, or Xcode behavior.
 metadata:
-  revision: "2026-11-26"
+  revision: "2026-12-10"
   short-description: Apple 官方文档与 Xcode 开发入口
 ---
 
@@ -52,8 +52,10 @@ The source map and verified URLs are in [references/sources.md](references/sourc
 
 ## 4. Build and verify with the right layer
 
-- Use the Xcode MCP server for workspace inspection, build, diagnostics, tests, and simulator/device interaction when it is available. Otherwise use the project's declared `xcodebuild` or Swift Package Manager command.
-- Use the Apple-provided `xctrace` skill for profiling, `modernize-tests` for test migration, and `device-interaction` only for UI verification on a simulator or device.
+- Use the Xcode MCP server for workspace inspection, build, simulator diagnostics, and simulator tests when it is available. Otherwise use the project's declared `xcodebuild` or Swift Package Manager command.
+- Use the Apple-provided `xctrace` skill for profiling, `modernize-tests` for test migration, and `device-interaction` only for Simulator UI verification.
+- For real iPhone or iPad testing, use the `ios-development-delivery` skill and only its Ghosthand Skill／CLI paths for screenshots, on-device OCR, taps, swipes, input, and logs. Do not use XCUITest, XCUIAutomation, Appium／WDA, `device-interaction`, or any other UI Automation to operate the real device. Simulator tests cannot replace real-device evidence.
+- If Ghosthand is unavailable, the device is disconnected, or signing／pairing fails, record the tool fault, affected journey, and recovery condition. Do not fall back to UI Automation. Real-device evidence records at least the Ghosthand version, device and OS, build number, target journey, key screenshots／OCR, operation result, and unverified items. The rule owner is [Cabinet TEAM §7](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口).
 - Do not use XCTest or XCUITest to launch, activate, or manipulate this Mac's product windows. Follow the host's GUI rules and the project's real acceptance entry.
 - Record the deployment target, Xcode/SDK, source URL and access date, build/test command and result, runtime entry, and any unverified item. A successful build is not a release, and a release is not user acceptance.
 
@@ -71,7 +73,7 @@ When installed in the active skill root, load only the skill that matches the cu
 | Profiling and hang triage | `xctrace` |
 | Xcode security settings and C bounds safety | `audit-xcode-security-settings`, `adopt-c-bounds-safety` |
 | App layout and resizability | `app-resizability` |
-| Simulator/device UI verification | `device-interaction` |
+| Simulator UI verification | `device-interaction` |
 
 These skills are exported from Xcode and can be refreshed with:
 
