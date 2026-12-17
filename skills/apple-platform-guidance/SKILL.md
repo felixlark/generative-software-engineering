@@ -8,6 +8,8 @@ metadata:
 
 # Apple Platform Guidance
 
+**验收目标**　核平台版本、原生接口和目标设备行为。按授权范围选用下列步骤，异常先对账再纠正。
+
 This skill adds Apple-platform facts and sources to GSE. GSE still owns the outcome, implementation discipline, evidence, and delivery; this skill does not grant extra permissions or replace project rules.
 
 ## 1. Pin the actual Apple target
