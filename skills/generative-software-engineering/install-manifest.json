@@ -4,8 +4,8 @@
     "LICENSE.egm": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "LICENSE.modern-web-guidance": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "LICENSE.pstack": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "SKILL.md": "f45e930819a43ffb83dd2a2e622d8c173818544d22793f9a76d81edc79ef08e5",
-    "agents/openai.yaml": "91d97084115474b0783b649da1274ac85b5cd24824b529318e135a37b9de4f98",
+    "SKILL.md": "85f3d52e28d6f480e9d4ebca225d4ac1ef75a327df0ba73291afc52d10f8fc4a",
+    "agents/openai.yaml": "b1bee6f4f7459dd5ec8868ea52537727c292b8014c495f16ba552195d9b5dbbe",
     "references/change-design.md": "1e3025c05403a6e65baf44c875b84d5d6db74ef8e2d07b9a1ee2d672581dbf64",
     "references/code-simplification.md": "8a9d773e1456e1c7634006356d4aeee0ee7d36a7b6fb8e7f3ec076681c4d2aba",
     "references/delivery-closure-heartbeat.md": "f92a45e9879977427eb68870be9045f1c372069dc05c7e086f615d4ca5671b45",
@@ -21,9 +21,9 @@
     "references/repeated-errors.md": "287562499dc07b1dd4a37adee7f4172db30be09f337064d6fa36296e81e8d113",
     "references/skill-routing.md": "3c19b9281a159d100760e5f2a563a41267f1962a9baa6635bd6920ef48695d17",
     "references/test-execution-strategy.md": "f43915941253c07658192fa8fd5a2ef7924dbccbffc921f5510c5d1f78d5c9c5",
-    "references/ui-ux-hci.md": "a638965e5c11e0376137232cb7b0a3cfb06181d4fc89b048759d5d4007be1c7e"
+    "references/ui-ux-hci.md": "84746a9c3a28847935c802695411edadbe69289504938b757d100ac70d57d6af"
   },
   "schema": "gse.skill-install-manifest/v1",
   "skill": "generative-software-engineering",
-  "version": "2026-12-04"
+  "version": "2026-12-29"
 }
