@@ -21,7 +21,7 @@ metadata:
 
 | 冲突 | 典型对象 |
 | --- | --- |
-| Git 写面 | checkout、index、branch、同一文件或生成物 |
+| Git 写面 | 同一可变 checkout、index、branch 或生成物。不同工作树中的同名文件可并行修改 |
 | 合同语义 | producer/consumer、payload、顺序、持久化格式 |
 | 运行资源 | build、install、service、database、port、device、window、desktop |
 | 外部效果 | 同一消息、订单、回执、Run、业务对象或不可逆副作用 |
@@ -32,8 +32,8 @@ metadata:
 
 | 问题 | 默认机制 |
 | --- | --- |
-| 并行写代码 | trunk、短分支、小 PR；并发 writer 使用项目允许的隔离 checkout |
-| 合并交错 | CI、required checks、merge queue；平台不可用时才用单一集成 owner |
+| 并行写代码 | GitHub Flow、独立 Codex Worktree、短分支和原 PR |
+| 合并交错 | 复用 CI 和合并队列。无队列时分别核最新目标、已审提交和合并结果，复验双方行为 |
 | 兼容合同 | 只对真实 consumer 做 contract tests；优先 additive change |
 | 破坏合同或数据迁移 | expand → migrate → contract；每阶段可部署 |
 | 发布解耦 | 现有 feature flag 或 progressive delivery；有实际需要才启用 |
@@ -71,7 +71,7 @@ lease 过期只是调度信息，不授权接管。新 writer 必须先确认旧
 
 - 依赖用 merge order 或平台队列表达，不建长期 integration branch。
 - 合并前对齐当前 base，并验证同一 head；多个 PR 各自绿不代表交错合并后正确。
-- 自动化 gate 优先于人工 main smoke。人工串行时，对**重复的交错防护**只保留一个能阻止交错的 gate，并绑定准确 head；项目或平台强制的安全、合规、审核和不可逆动作门禁不因此减少。
+- 仓库工具处理合并竞争。即使文本无冲突，也须核实此前行为仍然有效。保留平台强制的安全、合规、审核和不可逆动作门禁。
 - 回滚分为代码 revert、恢复上一制品、数据或外部效果补偿。前两层可能由 Git 或安装系统完成；不可逆数据和外部副作用只能 forward-fix 或补偿。
 - 高风险改动保留旧制品、兼容读或迁移回执；普通可逆代码改动不强制预演回滚。
 

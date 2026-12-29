@@ -4,15 +4,13 @@ Read this only when substantial development shares integration or release resour
 
 ## Shared integration and release resources
 
-Treat each checkout and its Git state as one write scope. Follow the repository's permitted isolation policy. Check provenance, baseline compatibility, diff, focused evidence, and conflicts before integrating a candidate. Protect unrelated dirty work.
+Use [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) for independent features. Start each short branch in its own Codex worktree at a verified target commit. Create a branch before pushing a detached HEAD. Separate trees may edit the same path. Keep unrelated changes intact. Reserve delegation and handback rules for subtasks within one outcome.
 
-Use the collaboration contract's [Integration section](https://github.com/felixlark/generative-software-engineering/blob/main/docs/COLLABORATION.md#integration) for safe-point continuation and handback. Independent outputs may proceed in parallel when their net benefit covers handoff and integration cost. Independent development builds in separate caches with no protected shared inputs do not require step-by-step release or desktop permission. Shared builds, installation targets, desktops, devices, and release channels retain their actual single-operator and capacity rules.
+Keep the original PR. Use the repository queue when available. Otherwise verify the current base, reviewed head and combined behavior before merging. If the base moves, refresh invalidated evidence. Check both changes even after a clean merge. Read back the merge and exercise affected paths. Link the issue without closing it while installation or actual acceptance remains open.
 
-Keep changes small enough to review and observe on the product's fast feedback surface. A release lane may batch several changes while retaining their source owners, candidate identities, and promised delivery targets. It does not silently inherit or close their outcome contracts. An owned patch may enter integration while its source task remains open.
+Isolate outputs and caches. Use existing tool locks only for conflicting writes to the same mutable target through the necessary readback. While one device installs, other builds proceed. Preserve unsaved input, pauses and pending operations. Release unused resources while waiting.
 
-A busy lane is a scheduling dependency. Record the owner, next action, and event that makes the task runnable in the existing work record; release resources no longer needed. Continue independent in-scope work or hand off a ready artifact to the existing lane. If distribution or user acceptance is promised, keep that obligation open until its receipt arrives. A queued release is not evidence of release or an external blocker.
-
-Evidence attached to an older candidate must be reassessed when a later change affects its claim. Freeze release candidate identity without freezing unrelated development. The maintained [collaboration rules](https://github.com/felixlark/generative-software-engineering/blob/main/docs/COLLABORATION.md) and [lifecycle](https://github.com/felixlark/generative-software-engineering/blob/main/docs/LIFECYCLE.md) define the method; local runbooks own commands and batching policy.
+Each change owner delivers their feature. Batch compatible changes when useful. Check actual inclusion on the latest merged source before a version-only bump. Verify each platform's digest against its artifact and use the same source commit for a batch. Reject downgrades and conflicting origins. Reconcile uploads by app, version, build and original operation ID. Reuse a matching receipt. Never replay an unknown result. Keep signing, installation, distribution and actual use distinct in each original issue.
 
 ## Existing continuation and recovery mechanisms
 

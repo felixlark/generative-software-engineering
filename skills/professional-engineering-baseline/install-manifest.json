@@ -1,12 +1,12 @@
 {
   "files": {
-    "SKILL.md": "2d2dcd2d20e771a937b968b8cc98499c203823929a67f715e8f8508307d912a6",
-    "agents/openai.yaml": "3db0a4beee33cfa985fc227c377d7bf8d1e6a86b69939c6c7970a6271dbef2bd",
+    "SKILL.md": "a41a52e4017546156f42e2a33d73d6d028dd1c57b77356fcbb9b7351e4e30d18",
+    "agents/openai.yaml": "795533dcfbad39ae09442727ec792080bf220f3e9aca8e14784a3b05e8ab6ae5",
     "evals/evals.json": "8622dfd568cf2074b2e897c1b810b1cc419248d7eac30d6372822b4240bd1de1",
-    "references/agent-vs-modern-practice.md": "6bcc94a8948b3bc2e03d0bb2c54a106f4aa612ccef123d428bd892ef2c8dedfb",
-    "references/engineering-gate-checklist.md": "ccc5a0b68125d69fdac2600a9db87820abf9a46e50bf0e8f8685f1a934a22f5c"
+    "references/agent-vs-modern-practice.md": "cda425b2654b2db1b9ced815996c0a60fad40dbc7692678acc374bb812e384f4",
+    "references/engineering-gate-checklist.md": "23b9c45c02cf6be89216a59f56c1e7d1e13602a75b894a8c1fb84d6efa845148"
   },
   "schema": "gse.skill-install-manifest/v1",
   "skill": "professional-engineering-baseline",
-  "version": "2026-12-04"
+  "version": "2026-12-29.1"
 }
