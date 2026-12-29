@@ -229,6 +229,9 @@ def target_status(
         BASELINE_MANIFEST,
         baseline_manifest,
     )
+    if not errors:
+        errors += markdown_link_errors(target_root / GSE.name, gse_manifest)
+        errors += markdown_link_errors(target_root / BASELINE.name, baseline_manifest)
     errors += check_gse_contract(target_root)
     return {
         "target_root": str(target_root),
