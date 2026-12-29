@@ -54,11 +54,11 @@ Keep implementation and distribution distinct without losing ownership:
 | --- | --- |
 | `patch_ready` | Owned diff and focused checks are reviewable; integrate against the current target. |
 | `integrated_preview` | Exact commit is on the integration line and observable in the promised fast feedback surface; record any remaining release obligation. |
-| `ready_for_release` | Candidate, included changes, and required checks are known; a release lane owns the next publication action. This is queue state, not an external blocker or a shipped result. |
+| `ready_for_release` | Candidate, included changes, checks and rollback are verified. Each change owner may proceed within authorization. |
 | `released` | The requested channel has a read-back distribution or deployment receipt bound to the candidate. |
 | `accepted` | The affected user path has been exercised on that channel, when the outcome requires it. |
 
-These are evidence states, not a mandatory sequence for every change. A product may combine stages or omit a channel that the outcome does not require. One release may carry several changes; each retains its original owner and promised target. The release lane owns the shared publication operation, while the root owner remains responsible for resolving any unmet promise on its source task. Never close an issue merely because it entered a release queue.
+Use only the evidence states relevant to the outcome. Changes may share a release. Each retains its owner and acceptance criteria until verified at the promised target.
 
 Integration is part of reaching the promised outcome. Do not require the source task to be in a successful terminal state before its owned, verified patch can be integrated; that makes integration and closure depend on each other. Admit a patch using its provenance, exact diff, baseline, and relevant focused checks, then verify the integrated candidate on the target feedback surface before closing the task at its agreed delivery target.
 

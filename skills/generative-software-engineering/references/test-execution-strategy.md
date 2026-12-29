@@ -1,8 +1,8 @@
 # Test execution strategy
 
 This reference decides **which tests run when and which prior results may be reused**. The project
-still owns what to test. [Evidence](../../../docs/EVIDENCE.md) defines claim-to-evidence mapping, and
-[minimal sufficient engineering](../../../docs/MINIMAL_SUFFICIENT_ENGINEERING.md) defines test value and
+still owns what to test. [Evidence](https://github.com/felixlark/generative-software-engineering/blob/main/docs/EVIDENCE.md) defines claim-to-evidence mapping, and
+[minimal sufficient engineering](https://github.com/felixlark/generative-software-engineering/blob/main/docs/MINIMAL_SUFFICIENT_ENGINEERING.md) defines test value and
 the complexity budget.
 
 “Required verification” does not mean “rerun the full suite after every edit.” It means the selected

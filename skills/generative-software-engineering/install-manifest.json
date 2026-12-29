@@ -4,12 +4,12 @@
     "LICENSE.egm": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "LICENSE.modern-web-guidance": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "LICENSE.pstack": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
-    "SKILL.md": "3b0ba031e54b24c46263daf03514b95bb2ac4cbc7284d601b83f9fb0328925d7",
-    "agents/openai.yaml": "b1bee6f4f7459dd5ec8868ea52537727c292b8014c495f16ba552195d9b5dbbe",
+    "SKILL.md": "fa75d03dcb19505e9ed8a9e051262c279b0583df69f5daf4565188f149d004d0",
+    "agents/openai.yaml": "caff7dbb2f1b780b898c7cfecac7b37a3e2cf3bfdbac9d4fa983321c147d76b3",
     "references/change-design.md": "1e3025c05403a6e65baf44c875b84d5d6db74ef8e2d07b9a1ee2d672581dbf64",
     "references/code-simplification.md": "8a9d773e1456e1c7634006356d4aeee0ee7d36a7b6fb8e7f3ec076681c4d2aba",
     "references/delivery-closure-heartbeat.md": "f92a45e9879977427eb68870be9045f1c372069dc05c7e086f615d4ca5671b45",
-    "references/delivery-coordination.md": "bd46de86102d8d05b2f47e79bdb64248ba2df9ae98c372463685130c7476256a",
+    "references/delivery-coordination.md": "42759a0c4baaa163f39e2bd751af5025623a226135e3d33dad89edc2cae7e32b",
     "references/feature-map-template.md": "f966bb3915b4699f1426dbfb26f209185dffa14204824252452792c4875bfc3c",
     "references/independent-review.md": "b9210ae8ffe9c9c4cfacf46428267bd1abfeaa7866506cebfb859b33566df415",
     "references/legacy-project-cleanup.md": "b6bc06f7a2f6784e1ace67c7205bc38792dfccffbe05c82679bf05aa51cb78f2",
@@ -19,11 +19,11 @@
     "references/project-verification.md": "83c656364aad4c40e682c52dde1e248f6ff2f79753783972df286c3d90ec6641",
     "references/pstack-workflows.md": "90194a6f4f27edcd3e027ea6ff4af77e5785b9d042f08a6fc18cadb302ef0c99",
     "references/repeated-errors.md": "287562499dc07b1dd4a37adee7f4172db30be09f337064d6fa36296e81e8d113",
-    "references/skill-routing.md": "3c19b9281a159d100760e5f2a563a41267f1962a9baa6635bd6920ef48695d17",
-    "references/test-execution-strategy.md": "f43915941253c07658192fa8fd5a2ef7924dbccbffc921f5510c5d1f78d5c9c5",
+    "references/skill-routing.md": "41f21923b2b23fc581c3cdc573c70967ceccd0b0d7db3dab40d919755ce51c99",
+    "references/test-execution-strategy.md": "4840cdfd91189bb508d49b3a970b5a0f3e85899ba8be031082abcbbd59a6b8f4",
     "references/ui-ux-hci.md": "65e634acd097f5d01f448de8d8f288206a13f7b52847827cbbbdcc4fa34c2bdf"
   },
   "schema": "gse.skill-install-manifest/v1",
   "skill": "generative-software-engineering",
-  "version": "2026-12-29.2"
+  "version": "2026-12-29.3"
 }

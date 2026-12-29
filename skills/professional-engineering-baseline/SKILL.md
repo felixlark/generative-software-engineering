@@ -1,30 +1,14 @@
 ---
 name: professional-engineering-baseline
-description: 所有软件开发、修复、重构、评审、合并、构建、安装、发布、故障修复和工程治理任务在进入实现前必须使用的现代工程纪律基线。它强制从项目当前集成基线与干净受控现场开工、先定义可验证结果、用自动化检查和风险相称的独立审查、只发布来源可核验的不可变制品、保留回滚与运行证据，并在完成后回收 worktree 和临时资源。只有完全只读的解释、分析、调研和未落地草稿可以跳过实现门禁。
+description: GSE 插件的内部依赖。选用 GSE 实现时补充风险相称的工程检查，复用部门基线证据。
 metadata:
-  revision: "2026-12-04"
-  short-description: 每个实现类开发任务的强制工程基线
+  revision: "2026-12-29.1"
+  short-description: GSE 内部工程检查
 ---
 
 # Professional Engineering Baseline
 
-**验收目标**　用代表性任务验证技能触发、执行结果与失败恢复，核对安装版和来源。按授权范围选用下列步骤，异常先对账再纠正。
-
-## 强制适用范围
-
-这是 GSE 所有实现类开发任务的默认工作方式，不是可选建议。
-
-在修改代码、配置、测试、构建、安装、部署、运行状态或工程规则前应用本 Skill。完全只读的解释、分析、调研和未落地草稿不需要实现门禁；一旦准备写入或发布，先完成这里的开工检查。
-
-按风险裁剪证据，不要把基线变成形式审批。无法满足某项要求时，说明具体缺口、影响和最小补救，不得用自述“已完成”跳过。
-
-本 Skill 负责 Agent 特有的执行纪律和门禁；生命周期、证据层级、协作和最小充分工程的规范正文仍归 GSE 的各单一归属文档。这里不建立第二套状态库或审批流程。
-
-如果本 Skill 的执行检查与 GSE 规范正文冲突，以对应 GSE owner 为准并修正本 Skill；只有用户或项目明确规定了更严格的强制政策时，才可在对应入口记录并引用该政策，不能把差异留成隐含的第二套规则。
-
-## 先分清 Agent 与成熟工程团队的差别
-
-成熟工程团队的核心不是知道更多 API，而是把正确做法变成默认、可执行、可复查的团队习惯。Agent 常见优势是搜索广、分析快、能跨模块推理和自动执行；常见缺口是把本地现象当成全局事实、把一次成功命令当成完整验证、把合并或测试绿灯当成用户验收。详细对照见[Agent 与现代工程实践的差异](references/agent-vs-modern-practice.md)。
+只在采用 GSE 实现时应用。沿用已核的目标、授权、验收和部门检查，按风险补差异。只读请求不触发实现检查。生命周期、证据和协作分别沿 GSE 对应规范。
 
 ## 1. 开工门
 
@@ -32,11 +16,8 @@ metadata:
 
 - `git status` 明确已有改动并保留无关内容。
 - fetch 后以项目声明的集成基线为起点；通常是 `origin/main`，也可能是项目明确指定的 release/维护 ref。读取部署 commit 和实际 checkout。
-- 按项目写入隔离政策选择 Codex worktree、branch 或规范 checkout 串行写入。隔离形式不改变“一个共享现场只能有一个 writer”的要求。
-- 新建任务记录 baseline SHA、结果负责人和写入范围。项目允许时优先使用从当前集成基线创建的独立任务 worktree；项目禁止新 worktree 时，在规范 checkout 串行写入。
-- 运行项目已有的 worktree/现场检查。当前目录的 HEAD、index、dirty 文件和 remote ref 必须和声明的 base 一致；不要把项目根、旧 checkout 或旧制品自动当成规范来源。
-- 接手本人已有的 WIP 时，先核对 owner、base、dirty 范围和退出条件；归属不明或可能覆盖他人工作时，保留现场并从最新基线重开。
-- principal/feature branch 或 worktree 超过一个工作周期、基线已明显前进，或无法证明它包含当前声明的集成基线时，先 rebase 并重验；若 rebase 不能安全进行，保留现场并从该基线重开。
+- 从已核目标提交开独立 Codex Worktree 和短分支。保护已有修改和在途操作，分离 HEAD 先建分支再推送。同一路径在不同工作树可以并行修改。
+- 续办核实际基线、分支、索引、在途写入及证据有效性。仅在目标、依赖或冲突影响候选时按仓库政策更新，禁止因时间流逝重建工作树或重写共享分支。
 - 不把未提交文件、聊天记忆、旧 checkout 或旧构建当规范来源。
 
 ## 2. 结果合同（规范归 GSE LIFECYCLE）
@@ -106,10 +87,10 @@ GSE 的证据层级是唯一规范。以下是 Agent 最容易混淆的 claim �
 
 写入隔离、集成责任和换手规则仍归 GSE；本节只补合并前必须读回的执行动作。
 
-- 保持短分支；PR 就绪前 rebase 到项目声明的集成基线并重跑受影响检查。
+- 沿原 Issue 和 PR 使用 GitHub Flow。可按仓库策略合入目标分支、变基私有短分支或使用合并队列。安装或实测未完成时保留原案开放。
 - PR 说明结果、范围、准确 base/head、影响面、共享消费者、发布单元、回滚和未覆盖项。
 - 合并前确认 head 仍是已审查、已检查的准确候选；合并后从准确 merge commit 做受影响 smoke。
-- 有 merge queue 或等价平台门禁时使用；没有时保持单一集成 writer，不能把多个独立绿灯当成交错合并后的集成证据。
+- 有合并队列时复用。无队列时各自核最新目标与候选，让仓库处理竞争。自动合并也须确认已交付行为仍在。目标前进使证据失效时推回原 PR，补验受影响功能。
 - 冲突解决如果改变语义、接口或测试预期，按新候选重新审查并重验；不能把“冲突已解”当成“行为仍正确”。
 - 分支和 worktree 不长期悬挂；合并后按项目规则回收自己创建且干净、无进程的现场。
 
@@ -118,7 +99,7 @@ GSE 的证据层级是唯一规范。以下是 Agent 最容易混淆的 claim �
 - 只从项目声明的集成/发布 ref 中已合入并冻结的准确 commit 构建正式制品；candidate、hotfix、backport 必须显式标记来源和适用版本，不能冒充正式来源。
 - 制品记录源码 commit、构建号、摘要/签名、目标平台和安装 receipt。
 - 版本号单调递增；降级必须有明确回退决定和放行证据。
-- 同一安装、签名、设备或发布资源只允许一个活跃 writer；安装要有互斥、读回和失败恢复 receipt。
+- 复用[交付协调](../generative-software-engineering/references/delivery-coordination.md)的制品核对与防重方法。仅冲突写入互斥，保留必要读回和失败恢复。
 - 高风险功能采用可观测的渐进发布、feature flag 或可关闭路径；明确 kill switch、回滚方式和数据补偿。
 - 安装成功不等于运行健康，运行健康不等于用户接受；分别记录。
 
@@ -135,7 +116,7 @@ GSE 的证据层级是唯一规范。以下是 Agent 最容易混淆的 claim �
 - 任务结束不是只关聊天：已合并、已 push、干净且无进程的自建 worktree 要回收；branch 按项目规则保留。
 - dirty、未知、暂停或含独有证据的 worktree 不自动删除；先由 owner 分类、归档或导出。
 - 定期用项目审计命令列出 dirty/stale/merged-clean worktree；只回收证明已合并且完全干净的树。
-- build、install、device、browser、window、database 和 socket 等共享资源按真实资源键串行。
+- 构建目录和缓存隔离。工具按真实资源键保护冲突写入，其他目标继续。
 
 ## 10. 完成声明（规范归 GSE LIFECYCLE）
 
@@ -168,15 +149,7 @@ GSE 的证据层级是唯一规范。以下是 Agent 最容易混淆的 claim �
 
 ## 安装与升级
 
-本 Skill 的源文件在 GSE 仓库 `skills/professional-engineering-baseline/`。更新后用 `install-manifest.json` 记录文件 SHA-256，并运行：
-
-```bash
-python3 scripts/verify_engineering_skills.py \
-  --target-root "$HOME/.agents/skills" \
-  --target-root "<other-skill-root>/skills"
-```
-
-校验失败、manifest 缺失、GSE 路由链接断开或任一目标文件哈希不一致时，按 `blocked(baseline-missing)` 处理，不继续受影响的实现、部署或发布。
+用 GSE 源仓 `scripts/verify_engineering_skills.py --target-root <插件技能根>` 校验两份安装清单、所列文件和路由。校验失败记录 `gse-unavailable` 与具体原因，补齐受影响的必要检查。
 
 ## 参考文献
 

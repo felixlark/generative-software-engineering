@@ -23,7 +23,7 @@ GSE_MANIFEST = GSE / "install-manifest.json"
 BASELINE_MANIFEST = BASELINE / "install-manifest.json"
 GSE_MARKERS = (
     "professional-engineering-baseline",
-    "blocked(baseline-missing)",
+    "gse-unavailable",
     "../professional-engineering-baseline/SKILL.md",
 )
 UI_ROUTING_MARKERS = (
@@ -165,7 +165,7 @@ def check_gse_contract(root: Path) -> list[str]:
         errors.append(f"missing GSE routing: {route}")
     else:
         route_text = route.read_text()
-        for marker in ("professional-engineering-baseline", "blocked(baseline-missing)"):
+        for marker in ("professional-engineering-baseline", "gse-unavailable"):
             if marker not in route_text:
                 errors.append(f"{route}: missing marker {marker}")
         for marker in UI_ROUTING_MARKERS:
@@ -229,6 +229,9 @@ def target_status(
         BASELINE_MANIFEST,
         baseline_manifest,
     )
+    if not errors:
+        errors += markdown_link_errors(target_root / GSE.name, gse_manifest)
+        errors += markdown_link_errors(target_root / BASELINE.name, baseline_manifest)
     errors += check_gse_contract(target_root)
     return {
         "target_root": str(target_root),

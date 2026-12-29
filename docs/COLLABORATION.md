@@ -1,6 +1,6 @@
 # Collaboration
 
-GSE treats multi-agent organization as a runtime decision shaped by dependency, risk, and integration cost.
+Independent features follow GitHub Flow in their own issues and PRs. Delegation below applies to subtasks of one outcome.
 
 ## When delegation helps
 
@@ -25,21 +25,17 @@ Sub-agents return evidence and a reviewable result. They do not close the root t
 
 ## Concurrent writers
 
-Treat a checkout and its Git index/branch as one mutable write scope, even when agents intend to edit different files. Each concurrent writer needs an isolated checkout/branch or an equivalent exclusive write environment with a recorded baseline and relative write scope. Overlapping scopes must be serialized, split, or explicitly integrated against the same known baseline.
-
-Apply the project's repository policy before choosing isolation. When it requires one canonical checkout on `main` and forbids new worktrees, serialize all source and Git writes there; parallel agents may inspect, research, or review without writing to that checkout. An isolated checkout is an option for projects that permit it, not a GSE requirement or an exception to local rules.
+Start a short branch in a separate Codex worktree from the verified target commit. Branch before pushing a detached HEAD. Only one operation may mutate the same index or checkout at a time. Independent trees may edit the same path without reservations.
 
 Protect unrelated dirty changes. A failed task cleans up only resources and changes it owns.
 
 ## Integration
 
-The root GSE integrates candidates by checking baseline compatibility, scope, diff, evidence, and conflicts. Evidence attached to an older candidate is invalidated when a later change can affect the claim it was meant to prove.
+Each feature owner checks the latest target, reviewed head and combined result in the original PR. Reuse a merge queue when available. Otherwise let repository tools arbitrate competing merges. Revalidate affected behavior after a base change or resolution, including prior fixes even if the merge is clean. Verify the actual merge.
 
-Assign one accountable operator at a time to each shared build slot, installation target, desktop, device, or release channel. Do not start a competing operation or mutate a build's inputs while that operation depends on them. Coordinate actual shared capacity rather than adding a permanent concurrency limit. Independent development builds in separate caches that share no protected inputs or release resources do not require step-by-step release or desktop permission. The exact capacity and release cadence remain product decisions.
+Isolate inputs, outputs and caches. Protect only conflicting operations on the same mutable resource through save and readback. Preserve unsaved input and pauses. Confirm effects and a safe handoff before changing operators. Release unused resources while waiting.
 
-Carry tightly dependent steps and a shared interactive session continuously to a complete business-safe point: the intended operation and necessary save/readback are complete, its effects are known, and the next operator can proceed safely. A tool step or checkpoint alone does not require a handback. With no ready waiter for the resource, continue similar authorized work only within the current [accepted scope](LIFECYCLE.md#outcome-contract) without releasing and requesting it again; repair or release ownership neither broadens that scope nor transfers a consumer's business outcome. Hand control to a ready waiter at that safe point. For repair or release work, normally hand back to the original consumer once the artifact is consumable; if an explicit, authorized temporary delegation in the accepted scope includes the consumer's backlog, follow that delegation's exit and handback conditions instead. Finishing a consumer's backlog is not otherwise part of repair or release acceptance. Release resources no longer needed while retaining outcome responsibility. Keep changes small enough to review and observe on the product's fast feedback surface.
-
-Separate the **change owner** from the **release lane owner**. The latter can batch publication for several changes after checking candidate identity and each change's inclusion; it does not silently inherit or close their outcome contracts. A busy lane is a scheduling dependency with an owner and wake event, not automatically a blocked feature. See [continuous delivery states](LIFECYCLE.md#continuous-delivery-states).
+Batch compatible changes when useful. Reuse matching artifacts and receipts across issues. Retain responsibility for actual acceptance in each issue. See [delivery coordination](../skills/generative-software-engineering/references/delivery-coordination.md) for provenance, recovery and deduplication.
 
 ## Messages and handover
 
