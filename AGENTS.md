@@ -78,3 +78,5 @@ Apply proposal, code, and formal-report review within their respective scopes an
 已进入开发交付的事项，由原结果负责人连续完成相称检查、提交推送、开 PR、自动合并、既定环境安装／部署及真实交互验收，不再逐阶段等待人工批准。必要审查由负责人自动组织并处理实质问题，不以等待特定云评审渠道作为默认停顿点；仅在本人明确指定亲验时等待本人。测试失败或实际缺陷继续修复；任务外敏感动作和本人明确暂停仍按具体边界办理。
 
 在原案授权范围内，核工程技能来源、门禁与真实采用。
+
+仅在 SmartShadow 自然巡检时，先读 [TEAM.md 现行巡检条款](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)及本根 AGENTS.md，再读本根[主管巡检点.md](主管巡检点.md)最新版，逐项执行并记录版本、结果和缺口。
