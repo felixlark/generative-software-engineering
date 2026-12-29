@@ -52,10 +52,13 @@ def skill_files(skill_dir: Path, manifest: Path) -> dict[str, str]:
 
 
 def write_manifest(skill_dir: Path, manifest: Path, skill: str) -> dict[str, Any]:
+    revision = re.search(r'^  revision: "([^"]+)"$', (skill_dir / "SKILL.md").read_text(), re.M)
+    if not revision:
+        raise ValueError(f"missing skill revision: {skill_dir}")
     value = {
         "schema": "gse.skill-install-manifest/v1",
         "skill": skill,
-        "version": "2026-12-04",
+        "version": revision.group(1),
         "files": skill_files(skill_dir, manifest),
     }
     encoded = (json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode()
