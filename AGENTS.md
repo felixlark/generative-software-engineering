@@ -1,34 +1,13 @@
 # Agent instructions
 
-每个可独立验收的新目标各开一条短 Issue，绑定一名新专员。不得向旧案追加新目标。原验收范围内的补证、退修与收尾沿原案办理。保留既有授权、暂停和唯一写入权。
+按[团队接单规则](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#直接交办准入与执行身份绑定)核原案、授权和暂停。独立新目标一案一名新专员，补证退修沿原案。秘书直连专员，决定与成果按原案 C1–C5 读回。跨线程按[角色矩阵](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a2a-角色矩阵)优先原生 Queue，忙碌或未知必须排队，仅确认空闲可直接启动。
 
-## 岗位分工
+按事项查[九部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#九部门入口速查)。工程从 Development 进入，实施前读 professional-engineering-baseline，再按需加载 GSE。各功能独立使用 Codex Worktree 和 PR，仅互斥实际冲突写入。保留在途改动，未知先对账，按授权交付并实测。
 
-- **专员** 在原案授权范围办理具体任务，核实交付结果，记录证据、未验项和阻塞。共享现场由一人写入。
+涉及 iPhone／iPad 真机时，先读[真机测试与证据](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。只用 Ghosthand，故障不回退 UI 自动化，模拟器不替代真机。
 
 **交付与验收**　用代表性任务验证技能触发、执行结果与失败恢复，核对安装版和来源。
 
-## 团队项目职责
-
-- 每个具体执行事项开始前绑定唯一主 Issue；主 Issue 登记 canonical URL、执行 thread／task ID、当前 writer 与验收条件，执行任务保留同一 Issue URL 和 thread／task ID。不得从 PR、消息或同号跨仓推断 Issue。
-- 同一 checkout／worktree、安装现场及发布资源同一时刻只允许一名活动 writer；保留并核对既有 dirty、暂停和 unknown，换手前先停止或隔离原 writer，禁止覆盖或替代写入。
-PR 合并、构建、局部测试或安装回执只证明对应层级，不代替真实用户入口验收。
-- 目标和重要取舍由用户决定，秘书记录并核对；本项目正式任务与跨组织公文通过 GitHub Issue／PR 流转，项目组内部在已授权范围使用 A2A。
-- 共用制度以 [Cabinet/TEAM.md](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md) 为正本；版本关系与跨端同步按该文件的「六、制度与跨端同步」和 12.4 节执行。本仓 `AGENTS.md` 保留当前项目专业边界和执行方法。
-
-## iOS 真机测试入口
-
-- 真实 iPhone／iPad 的调试和验收只使用 Ghosthand Skill／CLI 的截图、设备端 OCR、点击、滑动、输入和日志；禁止使用 XCUITest、XCUIAutomation、Appium／WDA 或其他 UI Automation 操作真机。当前 iOS Skill 入口为 [`apple-platform-guidance`](skills/apple-platform-guidance/SKILL.md)。
-- Simulator 的 Swift Testing、单元／集成测试和必要语义 UI 测试可以使用，但不能替代真机证据。
-- Ghosthand 故障、设备未连接或签名／配对失败时，按工具故障记录影响和恢复条件，禁止回退到 UI Automation。
-- 真机证据至少记录 Ghosthand 版本、设备与 OS、构建号、目标旅程、关键截图／OCR、操作结果和未验项。规则正本见 [Cabinet TEAM §7](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。
-
-## 按事项使用部门 Skill
-
-Skill 只提供方法、边界和检查，不改变岗位、授权、审批、`writer`、发布、设备或验收权限；需要部门另行接办时沿目标唯一 Issue。
-
-- GSE 是 `Development` 部门内的具体工程方法，不替代部门入口或 baseline。
-- 研究、内容和其他专业事项按实际需要选用对应部门入口 Skill，再按需要加载叶 Skill 或参考材料。
 - 专员在真实事项中记录实际加载的入口／叶 Skill、落实的检查和可复核结果；Skill 不可用或暂无适用事项时，记录原因和下一检查点。
 
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
@@ -60,22 +39,9 @@ GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程
 1. 新增或调小任何上限、槽位、名额、闸门、门槛、退避（包括并发数、负载准入、超时退避等）时，PR 正文须单列「新增限制」一节，写明位置、默认值和依据。此类改动不得绕过 PR 直接进入 main。
 2. 资源类参数默认不限、只观测；确需限制时须通过显式配置开启，不得在代码中写死最大值。外部硬限制（如外部接口限流、部署锁）须在注释中写明来源。
 
-### Limit-change rules (English translation)
-
-1. When adding or lowering any limit, slot count, quota, gate, threshold, or backoff (including concurrency, load admission, and timeout backoff), the PR body must include a separate “新增限制” (New limits) section stating the location, default value, and rationale. Such changes must not bypass a PR to enter main directly.
-2. Resource parameters default to unlimited operation with observation only. Any necessary limit must be enabled through explicit configuration; do not hard-code maximum values. Comments must cite the source of external hard limits, such as external API rate limits or deployment locks.
-
 ## 合并前评审
 
 方案审查、代码审查和正式回报审查按各自适用范围办理，沿 [协作规范](docs/COLLABORATION.md#review-scope-and-evidence-reuse)复用有效证据。候选级独立代码审查按用户明确要求、适用项目合同或具体高风险缺口启用；本仓不另设一律等待 Codex 自动评审的门槛。现有用户指定及平台强制检查保留，适用的阻塞性意见须处理后再合并。
-
-### Pre-merge review (English translation)
-
-Apply proposal, code, and formal-report review within their respective scopes and reuse valid evidence under the [collaboration rules](docs/COLLABORATION.md#review-scope-and-evidence-reuse). Enable candidate-level independent code review when the user, an applicable project contract, or a specific high-risk gap requires it; this repository adds no blanket wait for Codex automatic review. Preserve existing user-required and platform-required checks and resolve applicable blocking findings before merging.
-
-## 自动交付
-
-已进入开发交付的事项，由原结果负责人连续完成相称检查、提交推送、开 PR、自动合并、既定环境安装／部署及真实交互验收，不再逐阶段等待人工批准。必要审查由负责人自动组织并处理实质问题，不以等待特定云评审渠道作为默认停顿点；仅在本人明确指定亲验时等待本人。测试失败或实际缺陷继续修复；任务外敏感动作和本人明确暂停仍按具体边界办理。
 
 在原案授权范围内，核工程技能来源、门禁与真实采用。
 
