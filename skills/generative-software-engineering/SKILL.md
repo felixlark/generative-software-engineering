@@ -1,8 +1,8 @@
 ---
 name: generative-software-engineering
-description: Development 按需调用的工程方法。适用于跨模块实现、旧项目清理、集成与交付。按目标和风险补充验证，复用有效证据，追踪到实际入口。
+description: Development 按需调用的工程方法。适用于跨模块实现、项目级清理、集成与交付。按目标和风险补充验证，复用有效证据，追踪到实际入口。
 metadata:
-  revision: "2026-12-29.3"
+  revision: "2026-12-30.1"
   short-description: Development 的具体工程工作 Skill，按需路由实现门禁与叶技能
 ---
 
@@ -23,6 +23,7 @@ Development 管部门准入。选用 GSE 实现时，核本插件的 [profession
 - 测试套件较大、重复执行成本明显，或需要判断受影响测试、增量执行和结果复用时，读取[测试执行策略](references/test-execution-strategy.md)：按影响闭包选择测试，只复用输入相同的有效通过证据，并在发布／安装门保留干净全量验证。
 - 用户明确要求审查或精简多任务、多 Agent 并行开发治理，尤其是 lane、claim、worktree、合并顺序、分支回收与回滚规约时，调用独立安装的 **parallel-delivery-review**，先核其来源和版本：先识别真实共享写面和运行资源，优先复用现有 trunk、CI、merge queue、contract tests 与按层回滚。
 - 决定实现范围、增加机制或验证工作量时，使用 **avoid-overkill** 的工程模式；它也适用于检查 GSE 自身的流程改动。
+- 项目级清理、历年计划与专员盘点或跨工作树、构建和安装的断点排查，按技能路由显式调用独立安装的 **housekeeping**。
 - 陈旧项目、屎山代码、全面精简或仓库瘦身，使用[旧项目全面清理](references/legacy-project-cleanup.md)，贯通需求、架构、代码、测试和部署；不是只格式化当前代码。
 - 故障先用 **systematic-debugging**；需要理解调用链、历史理由或设计模块边界时，选对应 **pstack** 叶技能。
 - 拟定或实质修改可执行方案时，按[独立审查](references/independent-review.md)使用当前宿主实际可用的独立评审能力；不得把未安装的固定工具当成已审查，没有独立上下文时如实报告限制。用户明确选择 EGM 或其他完整评审流程时，走对应原技能。

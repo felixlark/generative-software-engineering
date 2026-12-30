@@ -37,6 +37,8 @@ This also changes the role of the engineer. The highest-leverage work increasing
 
 GSE is the engineering work skill linked from the Development department entry point. Its [skill routing](skills/generative-software-engineering/references/skill-routing.md) selects avoid-overkill, pstack, independent review, code simplification, Impeccable, Modern Web Guidance, platform guidance, and delivery skills once work enters engineering implementation. GSE owns when to call them, which implementation gates apply, and how their results join delivery; each skill maintains its own methods, cases, and tool protocols. Read the currently installed source when invoked, and integrate future engineering or process skills through the same routing approach.
 
+For project-wide cleanup, install [housekeeping](skills/housekeeping/SKILL.md) as a separate skill and invoke `$housekeeping`. Start with a read-only inventory to trace a requirement through open work, checkouts, builds, and the installed version.
+
 ## Start here
 
 - **Definition and invariants:** [`docs/SPECIFICATION.md`](docs/SPECIFICATION.md)

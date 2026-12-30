@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目级清理与验收"
+  short_description: "核对项目断点、在途工作与安装现场，按授权清理并验证恢复"
+  default_prompt: "使用 $housekeeping 核对项目现状，在授权范围内清理，验证恢复路径并报告实际收益。"
+policy:
+  allow_implicit_invocation: false
