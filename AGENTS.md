@@ -45,4 +45,4 @@ GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程
 
 在原案授权范围内，核工程技能来源、门禁与真实采用。
 
-SmartShadow 错峰巡检时，本组织主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
+SmartShadow 自然触发本组织巡检时，当轮主管按[主管巡检与上报条件](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#a40-巡检与秘书逐案接办)履职，逐项核对本根[主管巡检点](主管巡检点.md)。
