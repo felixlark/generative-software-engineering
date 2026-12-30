@@ -4,11 +4,11 @@
 
 按事项查[九部门入口速查](https://github.com/smart-shadow/Cabinet/blob/main/data/department-skill-catalog.md#九部门入口速查)。工程从 Development 进入，实施前读 professional-engineering-baseline，再按需加载 GSE。各功能独立使用 Codex Worktree 和 PR，仅互斥实际冲突写入。保留在途改动，未知先对账，按授权交付并实测。
 
-涉及 iPhone／iPad 真机时，先读[真机测试与证据](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。只用 Ghosthand，故障不回退 UI 自动化，模拟器不替代真机。
+涉及 iPhone／iPad 真机时，先读[真机测试与证据](https://github.com/smart-shadow/Cabinet/blob/main/TEAM.md#ios-真机测试入口)。真机操作只用 Ghosthand。故障时记录阻塞，入口恢复后仍用 Ghosthand 补验。UI 自动化仅限模拟环境，真机结论须有真实设备证据。
 
 **交付与验收**　用代表性任务验证技能触发、执行结果与失败恢复，核对安装版和来源。
 
-- 专员在真实事项中记录实际加载的入口／叶 Skill、落实的检查和可复核结果；Skill 不可用或暂无适用事项时，记录原因和下一检查点。
+- 专员在真实事项中记录实际加载的入口／叶 Skill、落实的检查和可复核结果；Skill 缺失、加载或使用受阻，或暂无适用事项时，记录原因和下一检查点。
 
 This repository develops the Generative Software Engineering method itself. Keep it product-agnostic and evidence-driven.
 
@@ -28,7 +28,7 @@ For GitHub README and public posts, follow the [communication language and publi
 
 ## 独立技能接入
 
-GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程实现范围内统一选路。接入独立工程或流程技能只维护触发条件、名称／发现方式与交接结果，执行时读取原技能当前版本；方法正文、案例、角色、标准和工具协议由原技能迭代，不复制到 GSE 维护。清理重复内容时保留 GSE 自有交付语义、必要归因与历史许可。
+GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程实现范围内统一选路。接入独立工程或流程技能只维护触发条件、名称／发现方式与交接结果，执行时读取原技能当前版本；方法正文、案例、角色、标准和工具协议仅由原技能维护。清理重复内容时保留 GSE 自有交付语义、必要归因与历史许可。
 
 ## 迭代宣发
 
@@ -36,12 +36,12 @@ GSE 是 Development 部门入口链接的具体工程工作 Skill，并在工程
 
 ## 限制类改动规则
 
-1. 新增或调小任何上限、槽位、名额、闸门、门槛、退避（包括并发数、负载准入、超时退避等）时，PR 正文须单列「新增限制」一节，写明位置、默认值和依据。此类改动不得绕过 PR 直接进入 main。
-2. 资源类参数默认不限、只观测；确需限制时须通过显式配置开启，不得在代码中写死最大值。外部硬限制（如外部接口限流、部署锁）须在注释中写明来源。
+1. 新增或调小任何上限、槽位、名额、闸门、门槛、退避（包括并发数、负载准入、超时退避等）时，PR 正文须单列「新增限制」一节，写明位置、默认值和依据。此类改动仅通过 PR 合并进入 main。
+2. 资源类参数默认只观测，保持无上限。确需限制时，必须通过显式配置开启，最大值只从配置读取。外部硬限制（如外部接口限流、部署锁）须在注释中写明来源。
 
 ## 合并前评审
 
-方案审查、代码审查和正式回报审查按各自适用范围办理，沿 [协作规范](docs/COLLABORATION.md#review-scope-and-evidence-reuse)复用有效证据。候选级独立代码审查按用户明确要求、适用项目合同或具体高风险缺口启用；本仓不另设一律等待 Codex 自动评审的门槛。现有用户指定及平台强制检查保留，适用的阻塞性意见须处理后再合并。
+方案审查、代码审查和正式回报审查按各自适用范围办理，沿 [协作规范](docs/COLLABORATION.md#review-scope-and-evidence-reuse)复用有效证据。候选级独立代码审查按用户明确要求、适用项目合同或具体高风险缺口启用；Codex 自动评审按本次适用要求办理，其余事项在相应审查完成后直接推进。现有用户指定及平台强制检查保留，适用的阻塞性意见须处理后再合并。
 
 在原案授权范围内，核工程技能来源、门禁与真实采用。
 
