@@ -38,6 +38,8 @@ GSE 把代码生成看作完整工程循环中的一种手段。代码仍然重�
 
 GSE 是 Development 部门入口链接的具体工程工作 Skill：工程实现进入 GSE 后，按[技能路由](skills/generative-software-engineering/references/skill-routing.md)选择 avoid-overkill、pstack、独立审查、代码简化、Impeccable、现代 Web 指导、平台指导和交付技能。GSE 只维护何时调用、实现门禁与结果衔接；具体方法、案例和工具协议由各技能独立更新，调用时读取当前安装版本。新增工程或流程技能也按此方式接入。
 
+项目级清理可单独安装 [housekeeping](skills/housekeeping/SKILL.md)，显式调用 `$housekeeping`。先做只读盘点，从一条需求追到在途事项、工作树、构建和实际安装版本。
+
 ## 从这里开始
 
 - **定义与不变量：**[`docs/SPECIFICATION.md`](docs/SPECIFICATION.md)

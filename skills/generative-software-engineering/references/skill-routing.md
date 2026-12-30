@@ -13,6 +13,7 @@ GSE 是 Development 部门入口链接的具体工程工作 Skill，在工程实
 | 何时调用 | 当前技能名 | 交接回 GSE 的结果 |
 | --- | --- | --- |
 | 选用 GSE 实现时 | 插件内 `professional-engineering-baseline` | 对照已核证据补差异，包括共享合同、审查、来源、回滚和实际交付 |
+| 项目级清理、交接盘点，或从历年计划、专员和工作树追查到实际安装的断点 | 独立安装的 [`housekeeping`](https://github.com/felixlark/generative-software-engineering/blob/main/skills/housekeeping/SKILL.md)，按名称显式加载并核版本 | 基线与冲突、逐项处置和读回、恢复验证、实际收益及保留项的责任人与恢复条件 |
 | 项目负责人巡办、完整需求持续交付、跨模块协调或交付后运营 | `software-project-manager` | 需求与功能/性能验收差距、原owner的近期成果和依赖处置、必要用户决定及真实运行/交付证据 |
 | 用户明确要求审查或设计多任务／多 Agent 并行开发治理，或精简 lane、claim、worktree、分支回收与回滚规约 | 独立安装的 `parallel-delivery-review`（另核版本） | 实际冲突面、保留或删除的协调机制、最小隔离、集成与按层回滚方案及相称证据 |
 | 确定实现范围、增加抽象／回退／测试或检查流程成本时 | `avoid-overkill`，工程模式 | 与当前结果和证据相称的变更、验证范围及停止条件 |
